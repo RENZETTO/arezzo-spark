@@ -6,6 +6,7 @@ import {
 import heroImg from "@/assets/hero-fields.jpg";
 import teamImg from "@/assets/team-photo.jpg";
 import lunchImg from "@/assets/lunch-photo.jpg";
+import staffImg from "@/assets/staff-photo.jpg";
 import { Countdown } from "@/components/Countdown";
 import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
@@ -208,6 +209,32 @@ const Index = () => {
               ))}
             </div>
           </Folder>
+        </div>
+      </section>
+
+      {/* STAFF FEATURE */}
+      <section className="relative bg-charcoal text-white overflow-hidden">
+        <div className="grid lg:grid-cols-2">
+          <div className="relative aspect-[3/4] lg:aspect-auto lg:min-h-[600px] overflow-hidden">
+            <img src={staffImg} alt="Lo staff di SportXTutti al Ca' de Cio'" className="w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24">
+            <span className="font-display uppercase text-xs tracking-[0.3em] text-sun">Lo staff</span>
+            <h2 className="font-display uppercase text-3xl sm:text-5xl mt-4 leading-tight">
+              Quattro persone,<br />una sola passione.
+            </h2>
+            <p className="mt-6 text-white/70 text-lg leading-relaxed">
+              Dietro ogni grande Camp c'è una squadra di professionisti che mette il cuore in ogni dettaglio.
+              Dal campo alla cucina, dall'organizzazione alla visione: ogni bambino è in mani sicure.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              {["Tecnica", "Inclusione", "Cura", "Esperienza"].map((t) => (
+                <span key={t} className="border border-white/20 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider">
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
