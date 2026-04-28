@@ -6,6 +6,7 @@ import {
 import heroImg from "@/assets/hero-fields.jpg";
 import teamImg from "@/assets/team-photo.jpg";
 import lunchImg from "@/assets/lunch-photo.jpg";
+import staffImg from "@/assets/staff-photo.jpg";
 import { Countdown } from "@/components/Countdown";
 import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
