@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import {
-  Star, ClipboardList, Whistle, Bus, MapPin, Instagram, Facebook,
+  Star, ClipboardList, Megaphone, Bus, MapPin, Instagram, Facebook,
   MessageCircle, Trophy, Sandwich, Sun, Sunrise, GraduationCap, Dumbbell,
 } from "lucide-react";
 import heroImg from "@/assets/hero-fields.jpg";
@@ -124,7 +124,7 @@ const Index = () => {
             <div className="grid sm:grid-cols-3 gap-4 mt-2">
               {[
                 { icon: <Star className="w-5 h-5" />, name: "Riccardo Daniele", role: "Responsabile Generale", detail: "The vision." },
-                { icon: <Whistle className="w-5 h-5" />, name: "Andrea Tuzzi", role: "Responsabile Tecnico", detail: "The soul of training. Eccellenza tecnica." },
+                { icon: <Megaphone className="w-5 h-5" />, name: "Andrea Tuzzi", role: "Responsabile Tecnico", detail: "The soul of training. Eccellenza tecnica." },
                 { icon: <ClipboardList className="w-5 h-5" />, name: "Meri Mantovani", role: "Responsabile Organizzativa", detail: "Hospitality, nutrition & management." },
               ].map((p) => (
                 <div key={p.name} className="bg-secondary/60 rounded-xl p-5 border border-border">
