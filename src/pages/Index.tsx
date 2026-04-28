@@ -7,6 +7,7 @@ import heroImg from "@/assets/hero-fields.jpg";
 import teamImg from "@/assets/team-photo.jpg";
 import lunchImg from "@/assets/lunch-photo.jpg";
 import staffImg from "@/assets/staff-photo.jpg";
+import logoImg from "@/assets/logo-summer-camp.png";
 import { Countdown } from "@/components/Countdown";
 import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
@@ -35,9 +36,13 @@ const Index = () => {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8 }}
-            className="float-anim inline-flex items-center gap-3 bg-sun text-charcoal px-6 py-3 rounded-full font-display uppercase text-xs sm:text-sm tracking-widest mb-8 shadow-2xl"
+            className="float-anim mb-8 mx-auto"
           >
-            <Trophy className="w-4 h-4" /> Summer Camp Per Tutti · 2026
+            <img
+              src={logoImg}
+              alt="Summer Camp Per Tutti 2026"
+              className="w-64 sm:w-80 lg:w-[420px] h-auto mx-auto drop-shadow-2xl"
+            />
           </motion.div>
 
           <motion.h1
