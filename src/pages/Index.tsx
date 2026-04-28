@@ -1,16 +1,312 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { motion } from "framer-motion";
+import {
+  Star, ClipboardList, Whistle, Bus, MapPin, Instagram, Facebook,
+  MessageCircle, Trophy, Sandwich, Sun, Sunrise, GraduationCap, Dumbbell,
+} from "lucide-react";
+import heroImg from "@/assets/hero-fields.jpg";
+import teamImg from "@/assets/team-photo.jpg";
+import lunchImg from "@/assets/lunch-photo.jpg";
+import { Countdown } from "@/components/Countdown";
+import { Folder } from "@/components/Accordion";
+import { PriceTable } from "@/components/PriceTable";
+import { SponsorMarquee } from "@/components/SponsorMarquee";
+import { waLink } from "@/lib/whatsapp";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
-  );
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.7 } },
 };
 
-const Index = PlaceholderIndex;
+const Index = () => {
+  return (
+    <main className="bg-background text-foreground">
+      {/* HERO */}
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div
+          className="absolute inset-0 bg-cover bg-center scale-110"
+          style={{ backgroundImage: `url(${heroImg})`, transform: "translateZ(0)" }}
+        />
+        <div className="absolute inset-0 bg-charcoal/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-charcoal/80" />
+
+        <div className="relative z-10 container mx-auto px-4 py-24 text-center text-white">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            className="float-anim inline-flex items-center gap-3 bg-sun text-charcoal px-6 py-3 rounded-full font-display uppercase text-xs sm:text-sm tracking-widest mb-8 shadow-2xl"
+          >
+            <Trophy className="w-4 h-4" /> Summer Camp Per Tutti · 2026
+          </motion.div>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="font-display uppercase text-4xl sm:text-6xl lg:text-8xl leading-[0.95] max-w-5xl mx-auto"
+          >
+            Il sogno inizia ad Arezzo:
+            <span className="block text-sun mt-2">SportXTutti @ Ca' de Cio'</span>
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 0.5 }}
+            className="mt-8 text-lg sm:text-xl text-white/85 max-w-2xl mx-auto font-medium"
+          >
+            Tecnica, amicizia e inclusione. Il Camp per tutti dove crescono i campioni.
+          </motion.p>
+
+          <motion.a
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+            href={waLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-2xl hover:scale-105 hover:shadow-sun/40 transition-all duration-300"
+          >
+            <MessageCircle className="w-5 h-5" />
+            Preiscriviti su WhatsApp
+          </motion.a>
+
+          <p className="mt-6 text-xs text-white/60 uppercase tracking-widest">
+            Inizio Camp · 11 Giugno 2026
+          </p>
+        </div>
+
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 w-px h-12 bg-white/40 animate-pulse" />
+      </section>
+
+      {/* COUNTDOWN */}
+      <Countdown />
+
+      {/* INTRO STRIP */}
+      <section className="container mx-auto px-4 py-20 sm:py-28">
+        <motion.div
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="max-w-3xl"
+        >
+          <span className="font-display uppercase text-xs tracking-[0.3em] text-grass">
+            La nostra missione
+          </span>
+          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-4 leading-tight">
+            Quattro settimane di sport,<br />sole e crescita.
+          </h2>
+          <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+            Dal 11 giugno 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini
+            che vogliono allenarsi come professionisti, divertirsi come amici e crescere come persone.
+          </p>
+        </motion.div>
+      </section>
+
+      {/* ACCORDION HUB */}
+      <section id="info" className="container mx-auto px-4 pb-24">
+        <div className="text-center mb-12">
+          <span className="font-display uppercase text-xs tracking-[0.3em] text-energy">
+            Tutto quello che devi sapere
+          </span>
+          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Il Camp in dettaglio</h2>
+        </div>
+
+        <div className="max-w-3xl mx-auto space-y-4">
+          <Folder
+            accent="grass"
+            icon={<Star className="w-5 h-5" />}
+            title="Chi comanda in campo? (I Responsabili)"
+            subtitle="Lo staff che fa la differenza"
+            defaultOpen
+          >
+            <div className="grid sm:grid-cols-3 gap-4 mt-2">
+              {[
+                { icon: <Star className="w-5 h-5" />, name: "Riccardo Daniele", role: "Responsabile Generale", detail: "The vision." },
+                { icon: <Whistle className="w-5 h-5" />, name: "Andrea Tuzzi", role: "Responsabile Tecnico", detail: "The soul of training. Eccellenza tecnica." },
+                { icon: <ClipboardList className="w-5 h-5" />, name: "Meri Mantovani", role: "Responsabile Organizzativa", detail: "Hospitality, nutrition & management." },
+              ].map((p) => (
+                <div key={p.name} className="bg-secondary/60 rounded-xl p-5 border border-border">
+                  <div className="w-10 h-10 rounded-lg bg-grass/10 text-grass flex items-center justify-center mb-3">
+                    {p.icon}
+                  </div>
+                  <h4 className="font-display uppercase text-sm">{p.name}</h4>
+                  <p className="text-xs font-bold text-grass mt-1 uppercase tracking-wider">{p.role}</p>
+                  <p className="text-sm text-muted-foreground mt-2">{p.detail}</p>
+                </div>
+              ))}
+            </div>
+          </Folder>
+
+          <Folder
+            accent="sky"
+            icon={<Sunrise className="w-5 h-5" />}
+            title="Formula Mattina"
+            subtitle="08:00 – 13:00"
+          >
+            <div className="grid sm:grid-cols-2 gap-3 text-sm">
+              {["Kit allenamento ufficiale", "Merenda sana", "Tecnica individuale", "Allenamenti professionali"].map((f) => (
+                <div key={f} className="flex items-center gap-2 text-charcoal">
+                  <span className="w-1.5 h-1.5 rounded-full bg-sky" /> {f}
+                </div>
+              ))}
+            </div>
+            <PriceTable
+              accent="sky"
+              rows={[
+                { weeks: "1 Sett.", price: "€130" },
+                { weeks: "2 Sett.", price: "€250" },
+                { weeks: "3 Sett.", price: "€360" },
+                { weeks: "4 Sett.", price: "€460" },
+              ]}
+            />
+          </Folder>
+
+          <Folder
+            accent="energy"
+            icon={<Sun className="w-5 h-5" />}
+            title="Formula Full Day"
+            subtitle="08:00 – 16:00 · Esperienza completa"
+          >
+            <div className="grid sm:grid-cols-2 gap-3 text-sm">
+              {[
+                { i: <Sunrise className="w-4 h-4" />, t: "Programma mattina completo" },
+                { i: <Sandwich className="w-4 h-4" />, t: "Pranzo healthy" },
+                { i: <Trophy className="w-4 h-4" />, t: "Tornei pomeridiani" },
+                { i: <Dumbbell className="w-4 h-4" />, t: "Multisport activities" },
+                { i: <GraduationCap className="w-4 h-4" />, t: "Assistenza compiti" },
+              ].map((f, i) => (
+                <div key={i} className="flex items-center gap-2 text-charcoal">
+                  <span className="text-energy">{f.i}</span> {f.t}
+                </div>
+              ))}
+            </div>
+            <PriceTable
+              accent="energy"
+              rows={[
+                { weeks: "1 Sett.", price: "€180" },
+                { weeks: "2 Sett.", price: "€340" },
+                { weeks: "3 Sett.", price: "€490" },
+                { weeks: "4 Sett.", price: "€630" },
+              ]}
+            />
+          </Folder>
+
+          <Folder
+            accent="sun"
+            icon={<Bus className="w-5 h-5" />}
+            title="Servizio Pulmino 🚌"
+            subtitle="Dalla tua porta al campo"
+          >
+            <p className="text-muted-foreground mb-4">Fermate attive in Arezzo:</p>
+            <div className="flex flex-wrap gap-2">
+              {["Piazza Guido Monaco", "Saione", "Giotto"].map((s) => (
+                <span key={s} className="inline-flex items-center gap-2 bg-sun/30 text-charcoal px-4 py-2 rounded-full font-bold text-sm">
+                  <MapPin className="w-3.5 h-3.5" /> {s}
+                </span>
+              ))}
+            </div>
+          </Folder>
+        </div>
+      </section>
+
+      {/* IMAGE STRIP */}
+      <section className="grid md:grid-cols-2 gap-1">
+        <div className="relative aspect-[4/3] overflow-hidden group">
+          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
+          <div className="absolute bottom-6 left-6 text-white">
+            <p className="font-display uppercase text-2xl">Una squadra,<br />una famiglia.</p>
+          </div>
+        </div>
+        <div className="relative aspect-[4/3] overflow-hidden group">
+          <img src={lunchImg} alt="Pranzo healthy al Camp" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
+          <div className="absolute bottom-6 left-6 text-white">
+            <p className="font-display uppercase text-2xl">Nutrizione<br />di qualità.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* SPONSOR */}
+      <section className="py-20">
+        <div className="text-center mb-10 px-4">
+          <span className="font-display uppercase text-xs tracking-[0.3em] text-charcoal/50">
+            I nostri partner
+          </span>
+          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Compagni di Squadra</h2>
+        </div>
+        <SponsorMarquee />
+      </section>
+
+      {/* MANIFESTO */}
+      <section className="bg-grass text-white py-24 px-4">
+        <motion.div
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="container mx-auto max-w-4xl text-center"
+        >
+          <span className="font-display uppercase text-xs tracking-[0.3em] text-white/70">
+            Il nostro manifesto
+          </span>
+          <h2 className="font-display uppercase text-3xl sm:text-5xl lg:text-6xl mt-4 leading-tight">
+            SportXTutti
+          </h2>
+          <p className="mt-8 text-xl sm:text-2xl leading-relaxed font-medium">
+            Perché il calcio popolare è un diritto di ogni bambino.
+            <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio'.</span>
+          </p>
+        </motion.div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-charcoal text-white py-16 px-4 pb-32 md:pb-16">
+        <div className="container mx-auto grid md:grid-cols-3 gap-10">
+          <div>
+            <p className="font-display uppercase text-2xl text-sun">SportXTutti</p>
+            <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Center</p>
+          </div>
+          <div>
+            <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Dove siamo</p>
+            <p className="flex items-start gap-2 text-sm">
+              <MapPin className="w-4 h-4 mt-0.5 text-sun shrink-0" />
+              Ca' de Cio' Training Center<br />Arezzo, Italia
+            </p>
+          </div>
+          <div>
+            <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Seguici</p>
+            <div className="flex gap-3">
+              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+                <Facebook className="w-4 h-4" />
+              </a>
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+                <MessageCircle className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div className="container mx-auto mt-12 pt-8 border-t border-white/10 text-xs text-white/40 text-center">
+          © 2026 SportXTutti @ Ca' de Cio' · Tutti i diritti riservati
+        </div>
+      </footer>
+
+      {/* STICKY MOBILE CTA */}
+      <a
+        href={waLink()}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-sun text-charcoal py-4 rounded-full font-display uppercase tracking-wider text-sm shadow-2xl flex items-center justify-center gap-2"
+      >
+        <MessageCircle className="w-4 h-4" /> Chatta con Meri e Andrea
+      </a>
+    </main>
+  );
+};
 
 export default Index;
