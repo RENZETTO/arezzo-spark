@@ -13,7 +13,16 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Montserrat', 'system-ui', 'sans-serif'],
+      },
       colors: {
+        sun: "hsl(var(--sun-yellow))",
+        grass: "hsl(var(--grass-green))",
+        sky: "hsl(var(--sky-blue))",
+        energy: "hsl(var(--energy-orange))",
+        charcoal: "hsl(var(--charcoal))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
