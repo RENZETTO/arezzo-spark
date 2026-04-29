@@ -268,15 +268,18 @@ const Index = () => {
       </section>
 
       {/* SPONSOR */}
-      <section className="py-20">
-        <div className="text-center mb-10 px-4">
+      <section className="relative bg-halftone py-24 overflow-hidden">
+        <div className="text-center mb-10 px-4 relative z-10">
           <span className="font-display uppercase text-xs tracking-[0.3em] text-charcoal/50">
             I nostri partner
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Compagni di Squadra</h2>
+          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Compagni di Squadra</h2>
         </div>
         <SponsorMarquee />
       </section>
+
+      {/* TICKER TAPE */}
+      <div className="ticker-tape h-3" />
 
       {/* MANIFESTO */}
       <section className="bg-grass text-white py-24 px-4">
