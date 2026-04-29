@@ -275,6 +275,29 @@ const Index = () => {
         </div>
       </section>
 
+      {/* MAP */}
+      <section className="relative bg-background py-20 px-4">
+        <div className="container mx-auto max-w-5xl">
+          <div className="text-center mb-8">
+            <span className="font-display uppercase text-xs tracking-[0.3em] text-grass">Dove ci troviamo</span>
+            <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Ca' de Cio' Training Centre</h2>
+            <p className="mt-3 text-muted-foreground">Arezzo · Il quartier generale del Camp Estivo</p>
+          </div>
+          <div className="rounded-3xl overflow-hidden shadow-card border-hairline aspect-[16/9] bg-secondary">
+            <iframe
+              title="Mappa Ca' de Cio' Training Centre"
+              src="https://www.google.com/maps?q=Ca'+de+Cio'+Arezzo&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
       {/* SPONSOR */}
       <section className="relative bg-halftone py-24 overflow-hidden">
         <div className="text-center mb-10 px-4 relative z-10">
