@@ -232,19 +232,19 @@ const Index = () => {
       <section className="relative bg-charcoal text-white overflow-hidden">
         <div className="grid lg:grid-cols-2">
           <div className="relative aspect-[3/4] lg:aspect-auto lg:min-h-[600px] overflow-hidden">
-            <img src={staffImg} alt="Lo staff di SportXTutti al Ca' de Cio'" className="w-full h-full object-cover" loading="lazy" />
+            <img src={staffImg} alt="Lo staff del Summer Camp Per Tutti al Ca' de Cio' Training Centre" className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24">
             <span className="font-display uppercase text-xs tracking-[0.3em] text-sun">Lo staff</span>
             <h2 className="font-display uppercase text-3xl sm:text-5xl mt-4 leading-tight">
-              Quattro persone,<br />una sola passione.
+              Una squadra,<br />una sola passione.
             </h2>
             <p className="mt-6 text-white/70 text-lg leading-relaxed">
-              Dietro ogni grande Camp c'è una squadra di professionisti che mette il cuore in ogni dettaglio.
-              Dal campo alla cucina, dall'organizzazione alla visione: ogni bambino è in mani sicure.
+              Dietro ogni grande Camp c'è uno staff di professionisti che mette il cuore in ogni dettaglio.
+              Dal campo alla cucina, dall'organizzazione alla logistica: ogni bambino e bambina è in mani sicure.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              {["Tecnica", "Inclusione", "Cura", "Esperienza"].map((t) => (
+              {["Multisport", "Inclusione", "Cura", "Esperienza"].map((t) => (
                 <span
                   key={t}
                   className="border border-white/20 hover:border-sun hover:text-sun px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-smooth cursor-default"
@@ -260,10 +260,10 @@ const Index = () => {
       {/* IMAGE STRIP */}
       <section className="grid md:grid-cols-2 gap-1">
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <img src={teamImg} alt="I ragazzi e le ragazze del Summer Camp Ca' de Cio' Training Centre" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
           <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
-            <p className="font-display uppercase text-2xl">Una squadra,<br />una famiglia.</p>
+            <p className="font-display uppercase text-2xl">Un gruppo,<br />una famiglia.</p>
           </div>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden group">
@@ -304,11 +304,11 @@ const Index = () => {
             Il nostro manifesto
           </span>
           <h2 className="font-impact uppercase text-6xl sm:text-8xl lg:text-9xl mt-4 leading-[0.9] tracking-tight">
-            SportXTutti
+            Summer Camp<br/>Per Tutti
           </h2>
           <p className="mt-10 text-xl sm:text-2xl leading-relaxed font-medium">
-            Perché il calcio popolare è un diritto di ogni bambino.
-            <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio'.</span>
+            Perché lo sport popolare è un diritto di ogni bambino e bambina.
+            <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio' Training Centre.</span>
           </p>
         </motion.div>
       </section>
@@ -319,16 +319,16 @@ const Index = () => {
           <div>
             <img
               src={logoImg}
-              alt="SportXTutti Summer Camp 2026"
+              alt="Summer Camp Per Tutti 2026"
               className="h-20 w-auto mb-3 drop-shadow-[0_8px_24px_rgba(255,204,0,0.25)] hover:scale-105 transition-premium"
             />
-            <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Center</p>
+            <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Centre</p>
           </div>
           <div>
             <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Dove siamo</p>
             <p className="flex items-start gap-2 text-sm">
               <MapPin className="w-4 h-4 mt-0.5 text-sun shrink-0" />
-              Ca' de Cio' Training Center<br />Arezzo, Italia
+              Ca' de Cio' Training Centre<br />Arezzo, Italia
             </p>
           </div>
           <div>
