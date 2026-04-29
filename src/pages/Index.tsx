@@ -314,7 +314,11 @@ const Index = () => {
       <footer className="bg-charcoal text-white py-16 px-4 pb-32 md:pb-16">
         <div className="container mx-auto grid md:grid-cols-3 gap-10">
           <div>
-            <p className="font-display uppercase text-2xl text-sun">SportXTutti</p>
+            <img
+              src={logoImg}
+              alt="SportXTutti Summer Camp 2026"
+              className="h-20 w-auto mb-3 drop-shadow-[0_8px_24px_rgba(255,204,0,0.25)] hover:scale-105 transition-premium"
+            />
             <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Center</p>
           </div>
           <div>
