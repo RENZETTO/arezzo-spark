@@ -49,10 +49,10 @@ const Index = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-display uppercase text-4xl sm:text-6xl lg:text-8xl leading-[0.95] max-w-5xl mx-auto"
+            className="font-impact uppercase text-5xl sm:text-7xl lg:text-9xl leading-[0.9] max-w-5xl mx-auto tracking-tight"
           >
             Il sogno inizia ad Arezzo:
-            <span className="block text-sun mt-2">SportXTutti @ Ca' de Cio'</span>
+            <span className="block text-sun mt-3 drop-shadow-[0_4px_24px_rgba(255,204,0,0.35)]">SportXTutti @ Ca' de Cio'</span>
           </motion.h1>
 
           <motion.p
