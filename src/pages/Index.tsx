@@ -220,6 +220,7 @@ const Index = () => {
             </div>
           </Folder>
         </div>
+        </div>
       </section>
 
       {/* STAFF FEATURE */}
