@@ -49,10 +49,10 @@ const Index = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-display uppercase text-4xl sm:text-6xl lg:text-8xl leading-[0.95] max-w-5xl mx-auto"
+            className="font-impact uppercase text-5xl sm:text-7xl lg:text-9xl leading-[0.9] max-w-5xl mx-auto tracking-tight"
           >
             Il sogno inizia ad Arezzo:
-            <span className="block text-sun mt-2">SportXTutti @ Ca' de Cio'</span>
+            <span className="block text-sun mt-3 drop-shadow-[0_4px_24px_rgba(255,204,0,0.35)]">SportXTutti @ Ca' de Cio'</span>
           </motion.h1>
 
           <motion.p
@@ -89,34 +89,39 @@ const Index = () => {
       <Countdown />
 
       {/* INTRO STRIP */}
-      <section className="container mx-auto px-4 py-20 sm:py-28">
-        <motion.div
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          className="max-w-3xl"
-        >
-          <span className="font-display uppercase text-xs tracking-[0.3em] text-grass">
-            La nostra missione
-          </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-4 leading-tight">
-            Quattro settimane di sport,<br />sole e crescita.
-          </h2>
-          <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            Dal 11 giugno 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini
-            che vogliono allenarsi come professionisti, divertirsi come amici e crescere come persone.
-          </p>
-        </motion.div>
+      <section className="relative bg-field-stripes bg-grain overflow-hidden">
+        <div className="deco-pitch-circle w-[520px] h-[520px] -right-40 -top-40 opacity-60 hidden md:block" />
+        <div className="container mx-auto px-4 py-20 sm:py-28 relative">
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="max-w-3xl"
+          >
+            <span className="inline-flex items-center gap-2 font-display uppercase text-xs tracking-[0.3em] text-grass">
+              <span className="w-8 h-px bg-grass" /> La nostra missione
+            </span>
+            <h2 className="font-impact uppercase text-4xl sm:text-6xl lg:text-7xl mt-5 leading-[0.95] text-charcoal">
+              Quattro settimane di sport,<br />
+              <span className="text-stroke-charcoal">sole e crescita.</span>
+            </h2>
+            <p className="mt-7 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl">
+              Dal 11 giugno 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini
+              che vogliono allenarsi come professionisti, divertirsi come amici e crescere come persone.
+            </p>
+          </motion.div>
+        </div>
       </section>
 
       {/* ACCORDION HUB */}
-      <section id="info" className="container mx-auto px-4 pb-24">
+      <section id="info" className="relative bg-pitch-grid">
+        <div className="container mx-auto px-4 py-24">
         <div className="text-center mb-12">
           <span className="font-display uppercase text-xs tracking-[0.3em] text-energy">
             Tutto quello che devi sapere
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Il Camp in dettaglio</h2>
+          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Il Camp in dettaglio</h2>
         </div>
 
         <div className="max-w-3xl mx-auto space-y-4">
@@ -215,6 +220,7 @@ const Index = () => {
             </div>
           </Folder>
         </div>
+        </div>
       </section>
 
       {/* STAFF FEATURE */}
@@ -262,32 +268,37 @@ const Index = () => {
       </section>
 
       {/* SPONSOR */}
-      <section className="py-20">
-        <div className="text-center mb-10 px-4">
+      <section className="relative bg-halftone py-24 overflow-hidden">
+        <div className="text-center mb-10 px-4 relative z-10">
           <span className="font-display uppercase text-xs tracking-[0.3em] text-charcoal/50">
             I nostri partner
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Compagni di Squadra</h2>
+          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Compagni di Squadra</h2>
         </div>
         <SponsorMarquee />
       </section>
 
+      {/* TICKER TAPE */}
+      <div className="ticker-tape h-3" />
+
       {/* MANIFESTO */}
-      <section className="bg-grass text-white py-24 px-4">
+      <section className="relative bg-grass text-white py-28 px-4 overflow-hidden">
+        <div className="absolute inset-0 bg-energy-stripes opacity-60" />
+        <div className="deco-pitch-circle w-[700px] h-[700px] left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 border-white/15" />
         <motion.div
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={fadeUp}
-          className="container mx-auto max-w-4xl text-center"
+          className="container mx-auto max-w-4xl text-center relative z-10"
         >
           <span className="font-display uppercase text-xs tracking-[0.3em] text-white/70">
             Il nostro manifesto
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl lg:text-6xl mt-4 leading-tight">
+          <h2 className="font-impact uppercase text-6xl sm:text-8xl lg:text-9xl mt-4 leading-[0.9] tracking-tight">
             SportXTutti
           </h2>
-          <p className="mt-8 text-xl sm:text-2xl leading-relaxed font-medium">
+          <p className="mt-10 text-xl sm:text-2xl leading-relaxed font-medium">
             Perché il calcio popolare è un diritto di ogni bambino.
             <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio'.</span>
           </p>
