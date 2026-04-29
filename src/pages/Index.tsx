@@ -213,7 +213,7 @@ const Index = () => {
             <p className="text-muted-foreground mb-4">Fermate attive in Arezzo:</p>
             <div className="flex flex-wrap gap-2">
               {["Piazza Guido Monaco", "Saione", "Giotto"].map((s) => (
-                <span key={s} className="inline-flex items-center gap-2 bg-sun/30 text-charcoal px-4 py-2 rounded-full font-bold text-sm">
+                <span key={s} className="inline-flex items-center gap-2 bg-sun/30 hover:bg-sun text-charcoal px-4 py-2 rounded-full font-bold text-sm shadow-soft hover:shadow-card hover:-translate-y-0.5 transition-premium cursor-default">
                   <MapPin className="w-3.5 h-3.5" /> {s}
                 </span>
               ))}
