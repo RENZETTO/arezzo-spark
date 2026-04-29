@@ -33,15 +33,17 @@ const Index = () => {
 
         <div className="relative z-10 container mx-auto px-4 py-24 text-center text-white">
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8 }}
-            className="float-anim mb-8 mx-auto"
+            initial={{ opacity: 0, scale: 0.6, y: -40, rotate: -8 }}
+            animate={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
+            transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+            className="mb-8 mx-auto"
           >
-            <img
+            <motion.img
               src={logoImg}
               alt="Summer Camp Per Tutti 2026"
-              className="w-64 sm:w-80 lg:w-[420px] h-auto mx-auto drop-shadow-2xl"
+              animate={{ y: [0, -14, 0], rotate: [0, 1.2, 0, -1.2, 0] }}
+              transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+              className="w-64 sm:w-80 lg:w-[420px] h-auto mx-auto drop-shadow-[0_25px_50px_rgba(255,204,0,0.35)] [filter:drop-shadow(0_8px_24px_rgba(0,0,0,0.45))_drop-shadow(0_0_40px_rgba(255,204,0,0.25))]"
             />
           </motion.div>
 
@@ -312,7 +314,11 @@ const Index = () => {
       <footer className="bg-charcoal text-white py-16 px-4 pb-32 md:pb-16">
         <div className="container mx-auto grid md:grid-cols-3 gap-10">
           <div>
-            <p className="font-display uppercase text-2xl text-sun">SportXTutti</p>
+            <img
+              src={logoImg}
+              alt="SportXTutti Summer Camp 2026"
+              className="h-20 w-auto mb-3 drop-shadow-[0_8px_24px_rgba(255,204,0,0.25)] hover:scale-105 transition-premium"
+            />
             <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Center</p>
           </div>
           <div>
