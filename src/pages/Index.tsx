@@ -325,13 +325,13 @@ const Index = () => {
           <div>
             <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Seguici</p>
             <div className="flex gap-3">
-              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
@@ -347,7 +347,7 @@ const Index = () => {
         href={waLink()}
         target="_blank"
         rel="noopener noreferrer"
-        className="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-sun text-charcoal py-4 rounded-full font-display uppercase tracking-wider text-sm shadow-2xl flex items-center justify-center gap-2"
+        className="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-sun text-charcoal py-4 rounded-full font-display uppercase tracking-wider text-sm shadow-cta active:scale-95 transition-premium flex items-center justify-center gap-2"
       >
         <MessageCircle className="w-4 h-4" /> Chatta con Meri e Andrea
       </a>
