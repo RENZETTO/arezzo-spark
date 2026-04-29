@@ -240,7 +240,10 @@ const Index = () => {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               {["Tecnica", "Inclusione", "Cura", "Esperienza"].map((t) => (
-                <span key={t} className="border border-white/20 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider">
+                <span
+                  key={t}
+                  className="border border-white/20 hover:border-sun hover:text-sun px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-smooth cursor-default"
+                >
                   {t}
                 </span>
               ))}
@@ -252,16 +255,16 @@ const Index = () => {
       {/* IMAGE STRIP */}
       <section className="grid md:grid-cols-2 gap-1">
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
-          <div className="absolute bottom-6 left-6 text-white">
+          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
+          <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
             <p className="font-display uppercase text-2xl">Una squadra,<br />una famiglia.</p>
           </div>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={lunchImg} alt="Pranzo healthy al Camp" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
-          <div className="absolute bottom-6 left-6 text-white">
+          <img src={lunchImg} alt="Pranzo healthy al Camp" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
+          <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
             <p className="font-display uppercase text-2xl">Nutrizione<br />di qualità.</p>
           </div>
         </div>
