@@ -71,7 +71,7 @@ const Index = () => {
             href={waLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-2xl hover:scale-105 hover:shadow-sun/40 transition-all duration-300"
+            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-cta hover:shadow-cta-hover hover:-translate-y-0.5 hover:scale-[1.02] active:scale-95 transition-premium"
           >
             <MessageCircle className="w-5 h-5" />
             Preiscriviti su WhatsApp
@@ -213,7 +213,7 @@ const Index = () => {
             <p className="text-muted-foreground mb-4">Fermate attive in Arezzo:</p>
             <div className="flex flex-wrap gap-2">
               {["Piazza Guido Monaco", "Saione", "Giotto"].map((s) => (
-                <span key={s} className="inline-flex items-center gap-2 bg-sun/30 text-charcoal px-4 py-2 rounded-full font-bold text-sm">
+                <span key={s} className="inline-flex items-center gap-2 bg-sun/30 hover:bg-sun text-charcoal px-4 py-2 rounded-full font-bold text-sm shadow-soft hover:shadow-card hover:-translate-y-0.5 transition-premium cursor-default">
                   <MapPin className="w-3.5 h-3.5" /> {s}
                 </span>
               ))}
@@ -240,7 +240,10 @@ const Index = () => {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               {["Tecnica", "Inclusione", "Cura", "Esperienza"].map((t) => (
-                <span key={t} className="border border-white/20 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider">
+                <span
+                  key={t}
+                  className="border border-white/20 hover:border-sun hover:text-sun px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-smooth cursor-default"
+                >
                   {t}
                 </span>
               ))}
@@ -252,16 +255,16 @@ const Index = () => {
       {/* IMAGE STRIP */}
       <section className="grid md:grid-cols-2 gap-1">
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
-          <div className="absolute bottom-6 left-6 text-white">
+          <img src={teamImg} alt="La squadra del Camp Ca' de Cio'" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
+          <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
             <p className="font-display uppercase text-2xl">Una squadra,<br />una famiglia.</p>
           </div>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={lunchImg} alt="Pranzo healthy al Camp" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent" />
-          <div className="absolute bottom-6 left-6 text-white">
+          <img src={lunchImg} alt="Pranzo healthy al Camp" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
+          <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
             <p className="font-display uppercase text-2xl">Nutrizione<br />di qualità.</p>
           </div>
         </div>
@@ -322,13 +325,13 @@ const Index = () => {
           <div>
             <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Seguici</p>
             <div className="flex gap-3">
-              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal flex items-center justify-center transition-colors">
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
@@ -344,7 +347,7 @@ const Index = () => {
         href={waLink()}
         target="_blank"
         rel="noopener noreferrer"
-        className="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-sun text-charcoal py-4 rounded-full font-display uppercase tracking-wider text-sm shadow-2xl flex items-center justify-center gap-2"
+        className="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-sun text-charcoal py-4 rounded-full font-display uppercase tracking-wider text-sm shadow-cta active:scale-95 transition-premium flex items-center justify-center gap-2"
       >
         <MessageCircle className="w-4 h-4" /> Chatta con Meri e Andrea
       </a>

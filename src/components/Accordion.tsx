@@ -25,20 +25,22 @@ export const Folder = ({ accent, icon, title, subtitle, children, defaultOpen }:
   const a = accentMap[accent];
 
   return (
-    <div className={`border-l-4 ${a.border} bg-white shadow-sm rounded-r-xl overflow-hidden transition-shadow hover:shadow-md`}>
+    <div
+      className={`group border-l-4 ${a.border} bg-white border-hairline shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-premium rounded-r-2xl rounded-l-sm overflow-hidden`}
+    >
       <button
         onClick={() => setOpen((o) => !o)}
-        className="w-full flex items-center gap-4 px-5 sm:px-7 py-5 text-left"
+        className="w-full flex items-center gap-4 px-5 sm:px-7 py-5 text-left transition-smooth hover:bg-secondary/40"
         aria-expanded={open}
       >
-        <div className={`w-11 h-11 rounded-lg flex items-center justify-center ${a.chip} shrink-0`}>
+        <div className={`w-11 h-11 rounded-xl flex items-center justify-center ${a.chip} shrink-0 ring-hairline transition-smooth group-hover:scale-105`}>
           {icon}
         </div>
         <div className="flex-1 min-w-0">
           <h3 className="font-display uppercase text-base sm:text-xl text-charcoal leading-tight">{title}</h3>
           {subtitle && <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">{subtitle}</p>}
         </div>
-        <motion.div animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.3 }}>
+        <motion.div animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}>
           <ChevronDown className={`w-5 h-5 ${a.text}`} />
         </motion.div>
       </button>
