@@ -89,34 +89,39 @@ const Index = () => {
       <Countdown />
 
       {/* INTRO STRIP */}
-      <section className="container mx-auto px-4 py-20 sm:py-28">
-        <motion.div
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true }}
-          variants={fadeUp}
-          className="max-w-3xl"
-        >
-          <span className="font-display uppercase text-xs tracking-[0.3em] text-grass">
-            La nostra missione
-          </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-4 leading-tight">
-            Quattro settimane di sport,<br />sole e crescita.
-          </h2>
-          <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            Dal 11 giugno 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini
-            che vogliono allenarsi come professionisti, divertirsi come amici e crescere come persone.
-          </p>
-        </motion.div>
+      <section className="relative bg-field-stripes bg-grain overflow-hidden">
+        <div className="deco-pitch-circle w-[520px] h-[520px] -right-40 -top-40 opacity-60 hidden md:block" />
+        <div className="container mx-auto px-4 py-20 sm:py-28 relative">
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="max-w-3xl"
+          >
+            <span className="inline-flex items-center gap-2 font-display uppercase text-xs tracking-[0.3em] text-grass">
+              <span className="w-8 h-px bg-grass" /> La nostra missione
+            </span>
+            <h2 className="font-impact uppercase text-4xl sm:text-6xl lg:text-7xl mt-5 leading-[0.95] text-charcoal">
+              Quattro settimane di sport,<br />
+              <span className="text-stroke-charcoal">sole e crescita.</span>
+            </h2>
+            <p className="mt-7 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl">
+              Dal 11 giugno 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini
+              che vogliono allenarsi come professionisti, divertirsi come amici e crescere come persone.
+            </p>
+          </motion.div>
+        </div>
       </section>
 
       {/* ACCORDION HUB */}
-      <section id="info" className="container mx-auto px-4 pb-24">
+      <section id="info" className="relative bg-pitch-grid">
+        <div className="container mx-auto px-4 py-24">
         <div className="text-center mb-12">
           <span className="font-display uppercase text-xs tracking-[0.3em] text-energy">
             Tutto quello che devi sapere
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl mt-3">Il Camp in dettaglio</h2>
+          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Il Camp in dettaglio</h2>
         </div>
 
         <div className="max-w-3xl mx-auto space-y-4">
