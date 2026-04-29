@@ -282,21 +282,23 @@ const Index = () => {
       <div className="ticker-tape h-3" />
 
       {/* MANIFESTO */}
-      <section className="bg-grass text-white py-24 px-4">
+      <section className="relative bg-grass text-white py-28 px-4 overflow-hidden">
+        <div className="absolute inset-0 bg-energy-stripes opacity-60" />
+        <div className="deco-pitch-circle w-[700px] h-[700px] left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 border-white/15" />
         <motion.div
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={fadeUp}
-          className="container mx-auto max-w-4xl text-center"
+          className="container mx-auto max-w-4xl text-center relative z-10"
         >
           <span className="font-display uppercase text-xs tracking-[0.3em] text-white/70">
             Il nostro manifesto
           </span>
-          <h2 className="font-display uppercase text-3xl sm:text-5xl lg:text-6xl mt-4 leading-tight">
+          <h2 className="font-impact uppercase text-6xl sm:text-8xl lg:text-9xl mt-4 leading-[0.9] tracking-tight">
             SportXTutti
           </h2>
-          <p className="mt-8 text-xl sm:text-2xl leading-relaxed font-medium">
+          <p className="mt-10 text-xl sm:text-2xl leading-relaxed font-medium">
             Perché il calcio popolare è un diritto di ogni bambino.
             <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio'.</span>
           </p>
