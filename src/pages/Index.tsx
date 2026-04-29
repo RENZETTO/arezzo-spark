@@ -71,7 +71,7 @@ const Index = () => {
             href={waLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-2xl hover:scale-105 hover:shadow-sun/40 transition-all duration-300"
+            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-cta hover:shadow-cta-hover hover:-translate-y-0.5 hover:scale-[1.02] active:scale-95 transition-premium"
           >
             <MessageCircle className="w-5 h-5" />
             Preiscriviti su WhatsApp
