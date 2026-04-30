@@ -53,8 +53,15 @@ const Index = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-impact uppercase text-5xl sm:text-7xl lg:text-9xl leading-[0.9] max-w-5xl mx-auto tracking-tight"
           >
-            Il sogno inizia ad Arezzo:
-            <span className="block text-sun mt-3 drop-shadow-[0_4px_24px_rgba(255,204,0,0.35)]">Summer Camp Per Tutti @ Ca' de Cio' Training Centre</span>
+            Il sogno inizia ad Arezzo
+            <span className="block mt-5">
+              <span className="inline-block bg-gradient-to-br from-sun via-[hsl(42_100%_55%)] to-[hsl(36_100%_50%)] bg-clip-text text-transparent drop-shadow-[0_6px_18px_rgba(255,204,0,0.45)] [text-shadow:0_2px_0_rgba(0,0,0,0.15)]">
+                Summer Camp Per Tutti
+              </span>
+              <span className="block text-2xl sm:text-3xl lg:text-4xl mt-3 text-white/90 font-display tracking-wide">
+                @ Ca' de Cio' Training Centre
+              </span>
+            </span>
           </motion.h1>
 
           <motion.p
