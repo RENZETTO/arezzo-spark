@@ -36,14 +36,16 @@ const Index = () => {
             initial={{ opacity: 0, scale: 0.6, y: -40, rotate: -8 }}
             animate={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
             transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-            className="mb-8 mx-auto"
+            className="mb-8 mx-auto relative"
           >
+            {/* Soft dark halo behind the logo to make CAMP white pop */}
+            <div className="absolute inset-0 mx-auto w-64 sm:w-80 lg:w-[420px] h-64 sm:h-80 lg:h-[420px] left-1/2 -translate-x-1/2 rounded-full bg-charcoal/50 blur-3xl scale-90" aria-hidden />
             <motion.img
               src={logoImg}
               alt="Summer Camp Per Tutti 2026"
               animate={{ y: [0, -14, 0], rotate: [0, 1.2, 0, -1.2, 0] }}
               transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-              className="w-64 sm:w-80 lg:w-[420px] h-auto mx-auto drop-shadow-[0_25px_50px_rgba(255,204,0,0.35)] [filter:drop-shadow(0_8px_24px_rgba(0,0,0,0.45))_drop-shadow(0_0_40px_rgba(255,204,0,0.25))]"
+              className="relative w-64 sm:w-80 lg:w-[420px] h-auto mx-auto [filter:drop-shadow(0_12px_28px_rgba(0,0,0,0.55))_drop-shadow(0_0_24px_rgba(0,0,0,0.45))]"
             />
           </motion.div>
 
