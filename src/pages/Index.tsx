@@ -80,7 +80,7 @@ const Index = () => {
           </motion.a>
 
           <p className="mt-6 text-xs text-white/60 uppercase tracking-widest">
-            Inizio Camp · 30 Giugno 2026 · 7 Settimane
+            Inizio Camp · 11 Giugno 2026 · 7 Settimane
           </p>
         </div>
 
@@ -109,7 +109,7 @@ const Index = () => {
               <span className="text-stroke-charcoal">sole e crescita.</span>
             </h2>
             <p className="mt-7 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-              Dal 30 giugno al 31 luglio 2026, il Ca' de Cio' Training Centre di Arezzo apre le porte a tutti i bambini e le bambine
+              Dall'11 giugno al 31 luglio 2026, il Ca' de Cio' Training Centre di Arezzo apre le porte a tutti i bambini e le bambine
               che vogliono provare tanti sport diversi, divertirsi insieme e crescere come persone.
             </p>
           </motion.div>
@@ -157,7 +157,7 @@ const Index = () => {
             accent="sky"
             icon={<Sunrise className="w-5 h-5" />}
             title="Formula Mattina"
-            subtitle="08:00 – 13:00"
+            subtitle="08:30 – 13:00"
           >
             <div className="grid sm:grid-cols-2 gap-3 text-sm">
               {["Kit di benvenuto", "Spuntino", "Multi attività sportive", "Escursione settimanale fuorisede"].map((f) => (
@@ -169,10 +169,8 @@ const Index = () => {
             <PriceTable
               accent="sky"
               rows={[
-                { weeks: "1 Sett.", price: "€130" },
-                { weeks: "2 Sett.", price: "€250" },
-                { weeks: "3 Sett.", price: "€360" },
-                { weeks: "4 Sett.", price: "€460" },
+                { weeks: "1 Settimana", price: "€75", uisp: "€60", early: "€64" },
+                { weeks: "2 Settimane", price: "€140", uisp: "€112", early: "€120" },
               ]}
             />
           </Folder>
@@ -181,7 +179,7 @@ const Index = () => {
             accent="energy"
             icon={<Sun className="w-5 h-5" />}
             title="Formula Full Day"
-            subtitle="08:00 – 16:00 · Esperienza completa"
+            subtitle="08:30 – 17:00 · Esperienza completa"
           >
             <div className="grid sm:grid-cols-2 gap-3 text-sm">
               {[
@@ -200,10 +198,8 @@ const Index = () => {
             <PriceTable
               accent="energy"
               rows={[
-                { weeks: "1 Sett.", price: "€180" },
-                { weeks: "2 Sett.", price: "€340" },
-                { weeks: "3 Sett.", price: "€490" },
-                { weeks: "4 Sett.", price: "€630" },
+                { weeks: "1 Settimana", price: "€110", uisp: "€88", early: "€94" },
+                { weeks: "2 Settimane", price: "€200", uisp: "€160", early: "€170" },
               ]}
             />
           </Folder>
