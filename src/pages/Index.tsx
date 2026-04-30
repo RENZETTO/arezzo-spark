@@ -12,6 +12,7 @@ import { Countdown } from "@/components/Countdown";
 import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
 import { SponsorMarquee } from "@/components/SponsorMarquee";
+import { StaffCarousel } from "@/components/StaffCarousel";
 import { waLink } from "@/lib/whatsapp";
 
 const fadeUp = {
@@ -143,23 +144,7 @@ const Index = () => {
             subtitle="Lo staff che fa la differenza"
             defaultOpen
           >
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-2">
-              {[
-                { icon: <Star className="w-5 h-5" />, name: "Riccardo Daniele", role: "Responsabile Organizzativo", detail: "The vision & organizzazione." },
-                { icon: <Megaphone className="w-5 h-5" />, name: "Andrea Tuzzi", role: "Responsabile Tecnico", detail: "The soul of training. Eccellenza multisport." },
-                { icon: <ClipboardList className="w-5 h-5" />, name: "Meri Mantovani", role: "Responsabile Logistica", detail: "Hospitality, nutrition & logistica." },
-                { icon: <Star className="w-5 h-5" />, name: "Marco Squarcialupi", role: "Staff", detail: "Energia, supporto e cura sul campo." },
-              ].map((p) => (
-                <div key={p.name} className="bg-secondary/60 rounded-xl p-5 border border-border">
-                  <div className="w-10 h-10 rounded-lg bg-grass/10 text-grass flex items-center justify-center mb-3">
-                    {p.icon}
-                  </div>
-                  <h4 className="font-display uppercase text-sm">{p.name}</h4>
-                  <p className="text-xs font-bold text-grass mt-1 uppercase tracking-wider">{p.role}</p>
-                  <p className="text-sm text-muted-foreground mt-2">{p.detail}</p>
-                </div>
-              ))}
-            </div>
+            <StaffCarousel />
           </Folder>
 
           <Folder
