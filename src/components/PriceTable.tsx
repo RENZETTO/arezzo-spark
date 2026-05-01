@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Sparkles, Tag } from "lucide-react";
+import { Sparkles } from "lucide-react";
+import uispLogo from "@/assets/sponsor-uisp.png";
 
 interface Row {
   weeks: string;
@@ -59,8 +60,9 @@ export const PriceTable = ({ rows, accent }: { rows: Row[]; accent: "sky" | "ene
                   <div className="mt-4 flex flex-col gap-2 text-xs">
                     {r.uisp && (
                       <div className="flex items-center justify-between gap-2 bg-charcoal/[0.04] hover:bg-charcoal/[0.08] rounded-lg px-3 py-2 transition-smooth">
-                        <span className="inline-flex items-center gap-1.5 font-bold uppercase tracking-wider text-charcoal/70">
-                          <Tag className="w-3 h-3" /> Soci UISP
+                        <span className="inline-flex items-center gap-2 font-bold uppercase tracking-wider text-charcoal/70">
+                          <img src={uispLogo} alt="UISP Sport per Tutti" className="h-5 w-auto object-contain" loading="lazy" />
+                          Soci UISP
                         </span>
                         <span className={`font-impact text-base ${accentText}`}>{r.uisp}</span>
                       </div>
