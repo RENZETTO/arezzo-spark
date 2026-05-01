@@ -96,32 +96,55 @@ const Index = () => {
             Preiscriviti su WhatsApp
           </motion.a>
 
-          <div className="mt-7 flex items-center justify-center gap-3 text-[10px] sm:text-xs text-white/70 uppercase tracking-[0.25em]">
-            <span className="h-px w-8 bg-white/40" />
-            Inizio · 11 Giugno 2026
-            <span className="w-1 h-1 rounded-full bg-sun" />
-            7 Settimane
-            <span className="h-px w-8 bg-white/40" />
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.9 }}
+            className="mt-8 flex flex-wrap items-center justify-center gap-3"
+          >
+            <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-2 rounded-full font-display uppercase text-xs sm:text-sm tracking-[0.15em] shadow-soft">
+              <span className="w-2 h-2 rounded-full bg-sun shadow-[0_0_12px_hsl(48_100%_50%)] animate-pulse" />
+              Inizio <span className="text-sun font-bold">11 Giugno 2026</span>
+            </span>
+            <span className="inline-flex items-center gap-2 bg-sun text-charcoal px-4 py-2 rounded-full font-impact uppercase text-xs sm:text-sm tracking-[0.15em] shadow-cta">
+              7 Settimane di Camp
+            </span>
+          </motion.div>
         </div>
 
         {/* scroll cue */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 0.8 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
+        <motion.button
+          onClick={() => {
+            const el = document.getElementById("info");
+            el?.scrollIntoView({ behavior: "smooth" });
+          }}
+          aria-label="Scorri verso il basso"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.3, duration: 0.8 }}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 z-10 group cursor-pointer"
         >
-          <span className="text-[10px] font-display uppercase tracking-[0.3em] text-white/60">Scroll</span>
-          <div className="relative w-px h-14 overflow-hidden">
-            <div className="absolute inset-x-0 top-0 h-full bg-white/15" />
-            <motion.div
-              animate={{ y: ["-100%", "100%"] }}
-              transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute inset-x-0 h-1/2 bg-gradient-to-b from-transparent via-sun to-transparent"
+          <span className="text-[10px] font-display uppercase tracking-[0.4em] text-white/70 group-hover:text-sun transition-colors">
+            Scopri il Camp
+          </span>
+          <div className="relative w-7 h-11 rounded-full border-2 border-white/40 group-hover:border-sun transition-colors flex justify-center pt-2">
+            <motion.span
+              animate={{ y: [0, 14, 0], opacity: [1, 0, 1] }}
+              transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
+              className="block w-1.5 h-1.5 rounded-full bg-sun"
             />
           </div>
-        </motion.div>
+          <motion.svg
+            animate={{ y: [0, 4, 0] }}
+            transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
+            width="14"
+            height="8"
+            viewBox="0 0 14 8"
+            className="text-white/60 group-hover:text-sun transition-colors"
+          >
+            <path d="M1 1l6 6 6-6" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          </motion.svg>
+        </motion.button>
       </section>
 
       {/* COUNTDOWN */}
