@@ -118,31 +118,32 @@ const Index = () => {
             const el = document.getElementById("info");
             el?.scrollIntoView({ behavior: "smooth" });
           }}
-          aria-label="Scorri verso il basso"
+          aria-label="Scorri verso il basso per scoprire il Camp"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.3, duration: 0.8 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 z-10 group cursor-pointer"
+          whileHover={{ y: -2 }}
+          className="absolute bottom-6 sm:bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 z-20 group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-sun rounded-full p-2"
         >
-          <span className="text-[10px] font-display uppercase tracking-[0.4em] text-white/70 group-hover:text-sun transition-colors">
+          <span className="px-4 py-1.5 rounded-full bg-charcoal/60 backdrop-blur-md border border-white/15 text-[11px] sm:text-xs font-display uppercase tracking-[0.35em] text-white group-hover:text-sun group-hover:border-sun/60 transition-colors shadow-soft">
             Scopri il Camp
           </span>
-          <div className="relative w-7 h-11 rounded-full border-2 border-white/40 group-hover:border-sun transition-colors flex justify-center pt-2">
+          <div className="relative w-7 h-11 rounded-full border-2 border-white/60 group-hover:border-sun transition-colors flex justify-center pt-2 bg-charcoal/30 backdrop-blur-sm">
             <motion.span
-              animate={{ y: [0, 14, 0], opacity: [1, 0, 1] }}
+              animate={{ y: [0, 14, 0], opacity: [1, 0.2, 1] }}
               transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-              className="block w-1.5 h-1.5 rounded-full bg-sun"
+              className="block w-1.5 h-1.5 rounded-full bg-sun shadow-[0_0_10px_hsl(48_100%_50%)]"
             />
           </div>
           <motion.svg
             animate={{ y: [0, 4, 0] }}
             transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-            width="14"
-            height="8"
+            width="16"
+            height="10"
             viewBox="0 0 14 8"
-            className="text-white/60 group-hover:text-sun transition-colors"
+            className="text-white group-hover:text-sun transition-colors drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]"
           >
-            <path d="M1 1l6 6 6-6" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M1 1l6 6 6-6" stroke="currentColor" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
           </motion.svg>
         </motion.button>
       </section>
