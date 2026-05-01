@@ -25,12 +25,19 @@ const Index = () => {
     <main className="bg-background text-foreground">
       {/* HERO */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center scale-110"
-          style={{ backgroundImage: `url(${heroImg})`, transform: "translateZ(0)" }}
+        <motion.div
+          initial={{ scale: 1.2 }}
+          animate={{ scale: 1.1 }}
+          transition={{ duration: 2.2, ease: [0.22, 1, 0.36, 1] }}
+          className="absolute inset-0 bg-cover bg-center will-change-transform"
+          style={{ backgroundImage: `url(${heroImg})` }}
         />
-        <div className="absolute inset-0 bg-charcoal/60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-charcoal/80" />
+        <div className="absolute inset-0 bg-charcoal/65" />
+        <div className="absolute inset-0 bg-gradient-to-b from-charcoal/40 via-transparent to-charcoal/95" />
+        {/* radial vignette */}
+        <div className="absolute inset-0 [background:radial-gradient(ellipse_at_center,transparent_30%,hsl(var(--charcoal)/0.7)_100%)]" />
+        {/* subtle stripe overlay */}
+        <div className="absolute inset-0 bg-energy-stripes opacity-[0.07]" />
 
         <div className="relative z-10 container mx-auto px-4 py-24 text-center text-white">
           <motion.div
@@ -89,12 +96,32 @@ const Index = () => {
             Preiscriviti su WhatsApp
           </motion.a>
 
-          <p className="mt-6 text-xs text-white/60 uppercase tracking-widest">
-            Inizio Camp · 11 Giugno 2026 · 7 Settimane
-          </p>
+          <div className="mt-7 flex items-center justify-center gap-3 text-[10px] sm:text-xs text-white/70 uppercase tracking-[0.25em]">
+            <span className="h-px w-8 bg-white/40" />
+            Inizio · 11 Giugno 2026
+            <span className="w-1 h-1 rounded-full bg-sun" />
+            7 Settimane
+            <span className="h-px w-8 bg-white/40" />
+          </div>
         </div>
 
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 w-px h-12 bg-white/40 animate-pulse" />
+        {/* scroll cue */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2, duration: 0.8 }}
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
+        >
+          <span className="text-[10px] font-display uppercase tracking-[0.3em] text-white/60">Scroll</span>
+          <div className="relative w-px h-14 overflow-hidden">
+            <div className="absolute inset-x-0 top-0 h-full bg-white/15" />
+            <motion.div
+              animate={{ y: ["-100%", "100%"] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+              className="absolute inset-x-0 h-1/2 bg-gradient-to-b from-transparent via-sun to-transparent"
+            />
+          </div>
+        </motion.div>
       </section>
 
       {/* COUNTDOWN */}
@@ -289,13 +316,20 @@ const Index = () => {
       </section>
 
       {/* SPONSOR */}
-      <section className="relative bg-halftone py-24 overflow-hidden">
-        <div className="text-center mb-10 px-4 relative z-10">
-          <span className="font-display uppercase text-xs tracking-[0.3em] text-charcoal/50">
+      <section className="relative bg-charcoal py-20 overflow-hidden">
+        <div className="absolute inset-0 bg-energy-stripes opacity-10" />
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="text-center mb-10 px-4 relative z-10"
+        >
+          <span className="font-display uppercase text-xs tracking-[0.3em] text-sun">
             I nostri partner
           </span>
-          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Compagni di Squadra</h2>
-        </div>
+          <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-white">Compagni di Squadra</h2>
+        </motion.div>
         <SponsorMarquee />
       </section>
 
