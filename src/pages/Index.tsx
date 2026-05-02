@@ -69,7 +69,7 @@ const Index = () => {
                 Summer Camp Per Tutti
               </span>
               <span className="block text-2xl sm:text-3xl lg:text-4xl mt-3 text-white/90 font-display tracking-wide">
-                @ Ca' de Cio' Training Centre
+                @ Ca' de Cio' Training Center
               </span>
             </span>
           </motion.h1>
@@ -170,7 +170,7 @@ const Index = () => {
               <span className="text-stroke-charcoal">sole e crescita.</span>
             </h2>
             <p className="mt-7 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-              Dall'11 giugno al 31 luglio 2026, il Ca' de Cio' Training Centre di Arezzo apre le porte a tutti i bambini e le bambine
+              Dall'11 giugno al 31 luglio 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini e le bambine
               che vogliono provare tanti sport diversi, divertirsi insieme e crescere come persone.
             </p>
           </motion.div>
@@ -273,7 +273,7 @@ const Index = () => {
       <section className="relative bg-charcoal text-white overflow-hidden">
         <div className="grid lg:grid-cols-2">
           <div className="relative aspect-[3/4] lg:aspect-auto lg:min-h-[600px] overflow-hidden">
-            <img src={staffImg} alt="Lo staff del Summer Camp Per Tutti al Ca' de Cio' Training Centre" className="w-full h-full object-cover" loading="lazy" />
+            <img src={staffImg} alt="Lo staff del Summer Camp Per Tutti al Ca' de Cio' Training Center" className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-20 py-16 lg:py-24">
             <span className="font-display uppercase text-xs tracking-[0.3em] text-sun">Lo staff</span>
@@ -301,7 +301,7 @@ const Index = () => {
       {/* IMAGE STRIP */}
       <section className="grid md:grid-cols-2 gap-1">
         <div className="relative aspect-[4/3] overflow-hidden group">
-          <img src={teamImg} alt="I ragazzi e le ragazze del Summer Camp Ca' de Cio' Training Centre" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
+          <img src={teamImg} alt="I ragazzi e le ragazze del Summer Camp Ca' de Cio' Training Center" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out" loading="lazy" />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/20 to-transparent transition-opacity duration-500 group-hover:from-charcoal/70" />
           <div className="absolute bottom-6 left-6 text-white transition-transform duration-500 group-hover:-translate-y-1">
             <p className="font-display uppercase text-2xl">Un gruppo,<br />una famiglia.</p>
@@ -321,12 +321,12 @@ const Index = () => {
         <div className="container mx-auto max-w-5xl">
           <div className="text-center mb-8">
             <span className="font-display uppercase text-xs tracking-[0.3em] text-grass">Dove ci troviamo</span>
-            <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Ca' de Cio' Training Centre</h2>
+            <h2 className="font-impact uppercase text-4xl sm:text-6xl mt-3 text-charcoal">Ca' de Cio' Training Center</h2>
             <p className="mt-3 text-muted-foreground">Arezzo · Il quartier generale del Camp Estivo</p>
           </div>
           <div className="rounded-3xl overflow-hidden shadow-card border-hairline aspect-[16/9] bg-secondary">
             <iframe
-              title="Mappa Ca' de Cio' Training Centre"
+              title="Mappa Ca' de Cio' Training Center"
               src="https://www.google.com/maps?q=Ca'+de+Cio'+Arezzo&output=embed"
               width="100%"
               height="100%"
@@ -379,7 +379,7 @@ const Index = () => {
           </h2>
           <p className="mt-10 text-xl sm:text-2xl leading-relaxed font-medium">
             Perché lo sport popolare è un diritto di ogni bambino e bambina.
-            <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio' Training Centre.</span>
+            <span className="block mt-3 text-white/85">Integrazione, rispetto e passione al Ca' de Cio' Training Center.</span>
           </p>
         </motion.div>
       </section>
@@ -393,13 +393,13 @@ const Index = () => {
               alt="Summer Camp Per Tutti 2026"
               className="h-20 w-auto mb-3 drop-shadow-[0_8px_24px_rgba(255,204,0,0.25)] hover:scale-105 transition-premium"
             />
-            <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Centre</p>
+            <p className="text-sm text-white/60 mt-2">Summer Camp 2026 · Ca' de Cio' Training Center</p>
           </div>
           <div>
             <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Dove siamo</p>
             <p className="flex items-start gap-2 text-sm">
               <MapPin className="w-4 h-4 mt-0.5 text-sun shrink-0" />
-              Ca' de Cio' Training Centre<br />Arezzo, Italia
+              Ca' de Cio' Training Center<br />Arezzo, Italia
             </p>
           </div>
           <div>
