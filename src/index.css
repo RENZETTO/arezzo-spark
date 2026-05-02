@@ -250,4 +250,31 @@
       hsl(var(--sun-yellow)) 80px
     );
   }
+
+  /* === SOCIAL / INCLUSIVE === */
+  .text-gradient-social {
+    background: linear-gradient(135deg, hsl(var(--grass-green)), hsl(var(--sky-blue)) 50%, hsl(var(--energy-orange)));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .ribbon-social {
+    background: linear-gradient(90deg,
+      hsl(var(--grass-green)) 0%,
+      hsl(var(--sun-yellow)) 33%,
+      hsl(var(--sky-blue)) 66%,
+      hsl(var(--energy-orange)) 100%
+    );
+  }
+  *:focus-visible {
+    outline: 2px solid hsl(var(--sun-yellow));
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-padding-top: 80px;
+  }
 }
