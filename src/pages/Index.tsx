@@ -13,6 +13,7 @@ import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
 import { SponsorMarquee } from "@/components/SponsorMarquee";
 import { StaffCarousel } from "@/components/StaffCarousel";
+import { SocialManifesto } from "@/components/SocialManifesto";
 import { waLink } from "@/lib/whatsapp";
 
 const fadeUp = {
@@ -102,10 +103,25 @@ const Index = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.55 }}
-            className="mt-7 text-base sm:text-xl text-white/80 max-w-2xl mx-auto font-medium leading-relaxed"
+            className="mt-7 text-base sm:text-xl text-white/85 max-w-2xl mx-auto font-medium leading-relaxed"
           >
-            Divertimento, amicizia e inclusione: il campo solare per tutti i ragazzi e le ragazze.
+            Un <strong className="text-sun">progetto sociale</strong> di sport popolare e inclusione.
+            Aperto a <strong className="text-white">tutti i bambini e le bambine</strong> — nessuno escluso.
           </motion.p>
+
+          {/* Social value pills */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.65 }}
+            className="mt-5 flex flex-wrap items-center justify-center gap-2"
+          >
+            {["Inclusione", "Sport popolare", "UISP", "Per tutti"].map((t) => (
+              <span key={t} className="px-3 py-1 rounded-full bg-white/8 border border-white/15 text-[10px] sm:text-xs font-display uppercase tracking-[0.2em] text-white/85 backdrop-blur-sm">
+                {t}
+              </span>
+            ))}
+          </motion.div>
 
           {/* Info bar - badges grouped */}
           <motion.div
