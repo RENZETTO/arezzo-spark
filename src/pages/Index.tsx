@@ -191,8 +191,14 @@ const Index = () => {
         </motion.button>
       </section>
 
+      {/* SOCIAL RIBBON */}
+      <div className="ribbon-social h-1.5 w-full" aria-hidden />
+
       {/* COUNTDOWN */}
       <Countdown />
+
+      {/* SOCIAL MANIFESTO — Progetto sociale */}
+      <SocialManifesto />
 
       {/* INTRO STRIP */}
       <section className="relative bg-field-stripes bg-grain overflow-hidden">
