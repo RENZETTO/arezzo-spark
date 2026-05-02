@@ -153,9 +153,12 @@ const Index = () => {
             <MessageCircle className="w-5 h-5" />
             Preiscriviti su WhatsApp
           </motion.a>
+
+          {/* spacer to keep scroll cue clear of CTA on small viewports */}
+          <div className="h-24 sm:h-20" aria-hidden />
         </div>
 
-        {/* scroll cue */}
+        {/* scroll cue — minimal & clean */}
         <motion.button
           onClick={() => {
             const el = document.getElementById("info");
@@ -166,27 +169,20 @@ const Index = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.3, duration: 0.8 }}
           whileHover={{ y: -2 }}
-          className="absolute bottom-6 sm:bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 z-20 group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-sun rounded-full p-2"
+          className="absolute bottom-5 sm:bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-20 group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-sun rounded-full p-1.5"
         >
-          <span className="px-4 py-1.5 rounded-full bg-charcoal/60 backdrop-blur-md border border-white/15 text-[11px] sm:text-xs font-display uppercase tracking-[0.35em] text-white group-hover:text-sun group-hover:border-sun/60 transition-colors shadow-soft">
-            Scopri il Camp
+          <span className="px-3 py-1 rounded-full bg-charcoal/55 backdrop-blur-md border border-white/15 text-[10px] font-display uppercase tracking-[0.3em] text-white/85 group-hover:text-sun group-hover:border-sun/50 transition-colors">
+            Scorri
           </span>
-          <div className="relative w-7 h-11 rounded-full border-2 border-white/60 group-hover:border-sun transition-colors flex justify-center pt-2 bg-charcoal/30 backdrop-blur-sm">
-            <motion.span
-              animate={{ y: [0, 14, 0], opacity: [1, 0.2, 1] }}
-              transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-              className="block w-1.5 h-1.5 rounded-full bg-sun shadow-[0_0_10px_hsl(48_100%_50%)]"
-            />
-          </div>
           <motion.svg
-            animate={{ y: [0, 4, 0] }}
-            transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-            width="16"
-            height="10"
+            animate={{ y: [0, 5, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+            width="14"
+            height="9"
             viewBox="0 0 14 8"
-            className="text-white group-hover:text-sun transition-colors drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]"
+            className="text-white/80 group-hover:text-sun transition-colors"
           >
-            <path d="M1 1l6 6 6-6" stroke="currentColor" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M1 1l6 6 6-6" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
           </motion.svg>
         </motion.button>
       </section>
