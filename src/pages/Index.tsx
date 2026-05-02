@@ -57,59 +57,86 @@ const Index = () => {
             />
           </motion.div>
 
+          {/* Eyebrow */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.15 }}
+            className="flex justify-center mb-5"
+          >
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 font-display uppercase text-[10px] sm:text-xs tracking-[0.3em] text-white/90">
+              <span className="w-1.5 h-1.5 rounded-full bg-sun animate-pulse" />
+              Edizione 2026 · Arezzo
+            </span>
+          </motion.div>
+
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-impact uppercase text-5xl sm:text-7xl lg:text-9xl leading-[0.9] max-w-5xl mx-auto tracking-tight"
+            className="font-impact uppercase text-[2.75rem] sm:text-7xl lg:text-9xl leading-[0.88] max-w-5xl mx-auto tracking-tight"
           >
-            Il sogno inizia ad Arezzo
-            <span className="block mt-5">
+            <span className="block text-white/95">Il sogno inizia</span>
+            <span className="block mt-2">
               <span className="inline-block bg-gradient-to-br from-sun via-[hsl(42_100%_55%)] to-[hsl(36_100%_50%)] bg-clip-text text-transparent drop-shadow-[0_6px_18px_rgba(255,204,0,0.45)] [text-shadow:0_2px_0_rgba(0,0,0,0.15)]">
-                Summer Camp Per Tutti
-              </span>
-              <span className="block text-2xl sm:text-3xl lg:text-4xl mt-3 text-white/90 font-display tracking-wide">
-                @ Ca' de Cio' Training Center
+                Summer Camp
               </span>
             </span>
+            <span className="block text-white/95 mt-2">Per Tutti</span>
           </motion.h1>
+
+          {/* Venue chip */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.45 }}
+            className="mt-6 flex justify-center"
+          >
+            <span className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-charcoal/50 backdrop-blur-md border border-white/15 text-white font-display uppercase text-xs sm:text-sm tracking-[0.2em] shadow-soft">
+              <MapPin className="w-3.5 h-3.5 text-sun" />
+              Ca' de Cio' <span className="text-sun">Training Center</span>
+            </span>
+          </motion.div>
 
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            className="mt-8 text-lg sm:text-xl text-white/85 max-w-2xl mx-auto font-medium"
+            transition={{ duration: 0.8, delay: 0.55 }}
+            className="mt-7 text-base sm:text-xl text-white/80 max-w-2xl mx-auto font-medium leading-relaxed"
           >
             Divertimento, amicizia e inclusione: il campo solare per tutti i ragazzi e le ragazze.
           </motion.p>
 
+          {/* Info bar - badges grouped */}
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+            className="mt-8 inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 py-3 rounded-2xl bg-white/[0.06] backdrop-blur-md border border-white/15 shadow-soft"
+          >
+            <span className="inline-flex items-center gap-2 bg-white/10 border border-white/15 text-white px-3.5 py-2 rounded-full font-display uppercase text-[11px] sm:text-xs tracking-[0.15em]">
+              <span className="w-2 h-2 rounded-full bg-sun shadow-[0_0_12px_hsl(48_100%_50%)] animate-pulse" />
+              Inizio <span className="text-sun font-bold">11 Giu 2026</span>
+            </span>
+            <span className="hidden sm:block w-px h-5 bg-white/20" />
+            <span className="inline-flex items-center gap-2 bg-sun text-charcoal px-3.5 py-2 rounded-full font-impact uppercase text-[11px] sm:text-xs tracking-[0.15em] shadow-cta">
+              <Sun className="w-3.5 h-3.5" />
+              7 Settimane
+            </span>
+          </motion.div>
+
           <motion.a
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.7 }}
+            transition={{ duration: 0.8, delay: 0.85 }}
             href={waLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 mt-10 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-cta hover:shadow-cta-hover hover:-translate-y-0.5 hover:scale-[1.02] active:scale-95 transition-premium"
+            className="inline-flex items-center gap-3 mt-9 bg-sun text-charcoal px-8 sm:px-12 py-5 rounded-full font-display uppercase tracking-wider text-sm sm:text-base shadow-cta hover:shadow-cta-hover hover:-translate-y-0.5 hover:scale-[1.02] active:scale-95 transition-premium"
           >
             <MessageCircle className="w-5 h-5" />
             Preiscriviti su WhatsApp
           </motion.a>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.9 }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-3"
-          >
-            <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-2 rounded-full font-display uppercase text-xs sm:text-sm tracking-[0.15em] shadow-soft">
-              <span className="w-2 h-2 rounded-full bg-sun shadow-[0_0_12px_hsl(48_100%_50%)] animate-pulse" />
-              Inizio <span className="text-sun font-bold">11 Giugno 2026</span>
-            </span>
-            <span className="inline-flex items-center gap-2 bg-sun text-charcoal px-4 py-2 rounded-full font-impact uppercase text-xs sm:text-sm tracking-[0.15em] shadow-cta">
-              7 Settimane di Camp
-            </span>
-          </motion.div>
         </div>
 
         {/* scroll cue */}
