@@ -13,7 +13,7 @@ import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
 import { SponsorMarquee } from "@/components/SponsorMarquee";
 import { StaffCarousel } from "@/components/StaffCarousel";
-import { SocialManifesto } from "@/components/SocialManifesto";
+
 import { waLink } from "@/lib/whatsapp";
 
 const fadeUp = {
@@ -193,8 +193,6 @@ const Index = () => {
       {/* COUNTDOWN */}
       <Countdown />
 
-      {/* SOCIAL MANIFESTO — Progetto sociale */}
-      <SocialManifesto />
 
       {/* INTRO STRIP */}
       <section className="relative bg-field-stripes bg-grain overflow-hidden">
