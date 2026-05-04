@@ -132,7 +132,7 @@ const Index = () => {
           >
             <span className="inline-flex items-center gap-2 bg-white/10 border border-white/15 text-white px-3.5 py-2 rounded-full font-display uppercase text-[11px] sm:text-xs tracking-[0.15em]">
               <span className="w-2 h-2 rounded-full bg-sun shadow-[0_0_12px_hsl(48_100%_50%)] animate-pulse" />
-              Inizio <span className="text-sun font-bold">11 Giu 2026</span>
+              Inizio <span className="text-sun font-bold">15 Giu 2026</span>
             </span>
             <span className="hidden sm:block w-px h-5 bg-white/20" />
             <span className="inline-flex items-center gap-2 bg-sun text-charcoal px-3.5 py-2 rounded-full font-impact uppercase text-[11px] sm:text-xs tracking-[0.15em] shadow-cta">
@@ -215,7 +215,7 @@ const Index = () => {
               <span className="text-stroke-charcoal">sole e crescita.</span>
             </h2>
             <p className="mt-7 text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-              Dall'11 giugno al 31 luglio 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini e le bambine
+              Dal 15 giugno al 31 luglio 2026, il Ca' de Cio' Training Center di Arezzo apre le porte a tutti i bambini e le bambine
               che vogliono provare tanti sport diversi, divertirsi insieme e crescere come persone.
             </p>
           </motion.div>
