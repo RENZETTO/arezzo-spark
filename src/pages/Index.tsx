@@ -109,6 +109,15 @@ const Index = () => {
             Aperto a <strong className="text-white">tutti i bambini e le bambine</strong> — nessuno escluso.
           </motion.p>
 
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 0.62 }}
+            className="mt-2 text-sm sm:text-base text-white/80 font-display uppercase tracking-[0.25em] underline decoration-sun decoration-2 underline-offset-4"
+          >
+            Dai 6 ai 14 anni
+          </motion.p>
+
           {/* Social value pills */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
