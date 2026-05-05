@@ -1,10 +1,10 @@
-// Replace 39TUONUMERO with the real phone number (e.g. 393331234567)
-export const WHATSAPP_PHONE = "39TUONUMERO";
+// Formato wa.me: solo cifre, con prefisso paese (es. 393331234567)
+export const WHATSAPP_PHONE = "393922834562";
 
 export const waLink = (msg?: string) => {
   const text = encodeURIComponent(
     msg ??
-      "Ciao! Ho visto il sito. Vorrei preiscrivere mio figlio al Camp di Ca' de Cio'. Mi servono info per la formula..."
+      "Ciao! Ho visto il vostro sito e sarei interessato a iscrivere mio figlio al campo estivo. Mi dareste qualche informazione in più su come funziona? Grazie!"
   );
   return `https://wa.me/${WHATSAPP_PHONE}?text=${text}`;
 };

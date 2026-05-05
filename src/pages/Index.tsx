@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import {
-  Star, ClipboardList, Megaphone, Bus, MapPin, Instagram, Facebook,
+  Star, ClipboardList, Megaphone, Bus, MapPin, Instagram,
   MessageCircle, Trophy, Sandwich, Sun, Sunrise, GraduationCap, Dumbbell,
 } from "lucide-react";
 import heroImg from "@/assets/hero-fields.jpg";
@@ -448,11 +448,14 @@ const Index = () => {
           <div>
             <p className="font-display uppercase text-xs tracking-widest text-white/50 mb-3">Seguici</p>
             <div className="flex gap-3">
-              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
+              <a
+                href="https://www.instagram.com/cadeciotrainingcenter"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium"
+              >
                 <Instagram className="w-4 h-4" />
-              </a>
-              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
-                <Facebook className="w-4 h-4" />
               </a>
               <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 rounded-full bg-white/10 hover:bg-sun hover:text-charcoal hover:-translate-y-0.5 hover:shadow-cta flex items-center justify-center transition-premium">
                 <MessageCircle className="w-4 h-4" />
