@@ -8,6 +8,7 @@ import teamImg from "@/assets/team-photo.jpg";
 import lunchImg from "@/assets/lunch-photo.jpg";
 import staffImg from "@/assets/staff-photo.jpg";
 import logoImg from "@/assets/logo-summer-camp.png";
+import ageBadgeImg from "@/assets/età dai 6 ai 14 anni.png";
 import { Countdown } from "@/components/Countdown";
 import { Folder } from "@/components/Accordion";
 import { PriceTable } from "@/components/PriceTable";
@@ -109,14 +110,19 @@ const Index = () => {
             Aperto a <strong className="text-white">tutti i bambini e le bambine</strong> — nessuno escluso.
           </motion.p>
 
-          <motion.p
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.62 }}
-            className="mt-2 text-sm sm:text-base text-white/80 font-display uppercase tracking-[0.25em] underline decoration-sun decoration-2 underline-offset-4"
+            className="mt-4 flex justify-center"
           >
-            Dai 6 ai 14 anni
-          </motion.p>
+            <img
+              src={ageBadgeImg}
+              alt="Età dai 6 ai 14 anni"
+              className="h-10 sm:h-12 w-auto"
+              loading="lazy"
+            />
+          </motion.div>
 
           {/* Social value pills */}
           <motion.div
